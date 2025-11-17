@@ -55,7 +55,7 @@ To find and use a saved password:
 
 ## Security Features
 
-*   **Auto-Lock**: For your security, the vault will automatically lock after a set period of inactivity or when you close the app. You will need to enter your Master Password again to unlock it.
+*   **Auto-Lock**: For added security, the vault will automatically lock after a minute of inactivity or when you close the app. You will need to enter your Master PIN again to unlock it.
 *   **Strong Encryption**: Your data is protected with industry-standard encryption (AES-256) to ensure it remains private and secure.
 
 ## Backup and Restore
